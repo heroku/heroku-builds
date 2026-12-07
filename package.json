@@ -73,6 +73,20 @@
   ],
   "//overrides": "serialize-javascript: mocha transitive dep, pinned for CVE-2024-11831",
   "overrides": {
-    "serialize-javascript": "^7.1.4"
+    "serialize-javascript": "^7.1.4",
+    "@oclif/core": {
+      "minimatch": "^11.0.10"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.10"
+    },
+    "mocha": {
+      "minimatch": "^11.0.10",
+      "glob": "^14.0.6"
+    },
+    "test-exclude": {
+      "minimatch": "^11.0.10",
+      "glob": "^14.0.6"
+    }
   }
 }
