@@ -77,9 +77,6 @@
     "@oclif/core": {
       "minimatch": "^11.0.10"
     },
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.10"
-    },
     "mocha": {
       "minimatch": "^11.0.10",
       "glob": "^14.0.6"
