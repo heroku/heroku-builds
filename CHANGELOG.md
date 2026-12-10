@@ -1,5 +1,15 @@
 # Change Log
 
+## [2.0.6](https://github.com/heroku/heroku-builds/compare/v2.0.5...v2.0.6) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#318](https://github.com/heroku/heroku-builds/issues/318)) ([33c94e1](https://github.com/heroku/heroku-builds/commit/33c94e13024acbff7ac2c26fb9af252881cbacfb))
+* bump tar from 7.5.22 to 8.1.5 ([#320](https://github.com/heroku/heroku-builds/issues/320)) ([9035d74](https://github.com/heroku/heroku-builds/commit/9035d74c4b4774824b68a5a9a31b64f748695d3f))
+* bump ws from 8.21.1 to 8.23.1 ([#319](https://github.com/heroku/heroku-builds/issues/319)) ([f2879fc](https://github.com/heroku/heroku-builds/commit/f2879fc0e854231ef9a697a455efc9193430c435))
+* override minimatch and glob to patched majors (security) ([#322](https://github.com/heroku/heroku-builds/issues/322)) ([35bb1e5](https://github.com/heroku/heroku-builds/commit/35bb1e539a81cac24bd8cd40410e07ae30e0190f))
+
 ## [2.0.5](https://github.com/heroku/heroku-builds/compare/v2.0.4...v2.0.5) (2026-10-29)
 
 
